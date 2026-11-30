@@ -1,6 +1,5 @@
 {
   "enabledPlugins": {
-    "tokeneconomizer@tokeneconomizer": true,
     "superdesign@superdesign": true
   }
 }
